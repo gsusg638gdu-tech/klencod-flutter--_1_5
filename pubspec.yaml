@@ -1,0 +1,19 @@
+name: empire_app
+description: تطبيق الإمبراطورية - إمبراطورية واحدة يديرها المستخدم
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.2.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+  sqflite: ^2.3.0
+  path: ^1.8.3
+  provider: ^6.1.1
+
+flutter:
+  uses-material-design: true
